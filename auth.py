@@ -98,11 +98,17 @@ def authenticate(username: str, password: str):
     if not verify_password(password, stored_password):
         return None
 
+    stored_role = user.get("role", "User")
+    role_aliases = {
+        "Administrator": "Admin",
+        "Backup Operator": "Backup Operation",
+    }
+
     return {
         "username": username,
         "name": user.get("name", username),
         "email": user.get("email", ""),
-        "role": user.get("role", "User")
+        "role": role_aliases.get(stored_role, stored_role)
     }
 
 
