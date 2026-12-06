@@ -1,0 +1,1336 @@
+Backup_Type,Workload_Type,Day_Of_Week,Backup_Size_GB,Throughput_MBps,Compression_Ratio,Backup_Hour,Weekend,Status,Target
+Log,Microsoft Sql Database,Wednesday,0.026172,0.66220703125,233.1,17.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Wednesday,72.7,12.4,6.4,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,26.1,1.1,9.2,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.027246,0.5748046875,224.4,18.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.030273,0.79775390625,207.0,19.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.029785,0.511328125,210.8,20.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.029395,0.66943359375,212.2,21.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Wednesday,54.4,316.3,144.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,258.4,24.2,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.030859,0.7310546875,201.1,22.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.028809,0.65947265625,221.3,23.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,31.2,81.4,11.0,4.0,0,Success,0
+Differential,Microsoft Sql Database,Thursday,0.024805,1.6,30.5,5.0,0,Failed,1
+Synthetic Full,File System,Thursday,2.9,1.9,50.7,5.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.032715,0.84306640625,190.1,6.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.028125,0.6916015625,229.2,7.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.028906,0.65185546875,217.5,8.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.031348,0.8037109375,199.3,9.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.030469,0.69892578125,205.9,10.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.028809,0.72548828125,219.5,11.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,34.3,24.2,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,4.5,10.2,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.028906,0.65009765625,212.2,12.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,159.7,1.5,40.1,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.029004,0.696484375,215.6,13.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.029004,0.719921875,216.2,14.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.027734,0.6294921875,222.6,15.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.02832,0.6689453125,221.3,16.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.028809,0.7009765625,216.6,17.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,28.1,1.4,8.6,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,68.4,12.9,5.0,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.030566,0.71064453125,203.2,18.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.02793,0.654296875,219.9,19.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.029297,0.70693359375,209.4,20.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.027734,0.6078125,221.7,21.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,221.6,24.2,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.025879,0.6177734375,229.2,22.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.030566,0.697265625,198.7,23.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,30.9,80.6,5.3,4.0,0,Success,0
+Synthetic Full,File System,Friday,0.768945,3.4,10.2,5.0,0,Success,0
+Differential,Microsoft Sql Database,Friday,0.025098,1.6,30.7,5.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.030859,0.70771484375,203.7,6.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.029102,0.7330078125,213.0,7.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.028906,0.6619140625,216.2,8.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.028711,0.7029296875,213.7,9.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.025684,0.56318359375,233.0,10.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.027148,0.66337890625,230.1,11.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,4.5,9.7,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,41.2,14.7,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.030762,0.75078125,202.6,12.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,27.2,0.45703125,10.1,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.02832,0.71328125,219.9,13.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.029102,0.7533203125,213.7,14.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.029102,0.67880859375,214.3,15.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.029785,0.63076171875,211.5,16.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.026465,0.608984375,229.9,17.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,394.8,13.1,102.3,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,168.7,12.6,19.8,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.025586,0.65234375,231.9,18.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.033789,1.1,190.0,19.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.129004,6.7,76.3,19.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044922,1.1,227.6,20.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047852,1.3,214.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,198.8,21.9,2.9,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.039258,1.0,249.5,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04375,1.2,234.4,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,33.3,81.1,7.7,4.0,1,Success,0
+Synthetic Full,File System,Saturday,9.1,7.2,2.2,5.0,1,Success,0
+Differential,Microsoft Sql Database,Saturday,0.06416,4.1,23.1,5.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046289,1.2,219.0,6.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.047461,1.3,213.6,7.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044141,1.2,231.5,8.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04082,1.2,243.4,9.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045215,1.2,227.9,10.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043652,1.2,235.6,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,115.5,16.6,15.2,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,4.4,9.5,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.047754,1.3,214.6,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,0.0,0.0,1.0,13.0,1,Failed,1
+Synthetic Full,VMware Virtual Machine,Saturday,25.3,0.437890625,9.7,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04502,1.3,225.2,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043945,1.1,234.1,14.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043262,1.3,234.1,15.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.039551,0.9064453125,248.5,16.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044043,1.1,231.5,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,263.2,13.9,30.9,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,21.8,0.93095703125,9.7,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.039551,0.86806640625,247.4,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.042676,1.3,239.9,19.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043945,1.2,232.1,20.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043652,1.1,234.8,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,183.4,20.4,3.2,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043262,1.1,237.5,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045508,1.2,226.9,23.0,1,Success,0
+Full,Microsoft Sql Database,Sunday,0.143848,6.6,76.7,4.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,29.8,80.2,6.7,4.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,764.2,272.0,247.3,5.0,1,Success,0
+Differential,Microsoft Sql Database,Sunday,0.016895,1.1,75.6,5.0,1,Success,0
+Synthetic Full,File System,Sunday,0.242773,2.4,17.8,5.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047168,1.2,219.0,6.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045703,0.91953125,226.7,7.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045117,1.1,230.3,8.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046973,1.4,217.7,9.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044336,1.1,233.6,10.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,1126.4,180.7,398.4,11.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.042188,1.0,242.3,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,28.7,11.8,0.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.425684,1.4,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045215,0.83212890625,225.2,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,145.1,1.4,47.7,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Sunday,0.043262,1.1,232.5,13.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.039062,1.0,251.3,14.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.040332,1.0,250.6,15.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044238,1.1,228.5,16.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043359,1.2,233.8,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,46.7,11.3,4.0,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,20.8,1.0,9.6,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045508,1.2,223.1,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.042773,1.1,236.6,19.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044727,1.2,228.8,20.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,5017.6,271.9,337.1,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,137.9,1.0,63.9,21.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,21.0,1,Failed,1
+Log,Microsoft Sql Database,Sunday,0.041504,1.0,244.4,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,96.9,13.2,2.6,22.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.041211,1.1,245.6,22.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,6348.8,273.6,297.1,23.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.042188,1.2,240.6,23.0,1,Success,0
+Full,VMware Virtual Machine,Monday,3788.8,45.7,177.9,0.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,30.5,72.3,6.8,4.0,0,Success,0
+Differential,Microsoft Sql Database,Monday,0.035547,2.3,38.2,5.0,0,Success,0
+Synthetic Full,File System,Monday,0.248633,2.4,17.2,5.0,0,Success,0
+Full,File System,Monday,17.4,2.0,176.4,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046777,1.3,216.1,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04043,1.0,250.1,7.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044629,1.1,227.8,8.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.042188,1.1,242.2,9.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.040332,0.95048828125,248.2,10.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.040137,0.9763671875,246.3,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,4.1,9.8,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,135.6,12.0,39.6,12.0,0,Failed,1
+Log,Microsoft Sql Database,Monday,0.039062,0.91767578125,251.9,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Monday,16.4,0.28486328125,8.8,13.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.043555,1.2,232.8,13.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.05,1.4,202.8,14.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044336,1.4,220.2,15.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.049316,1.4,203.1,16.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.040234,0.79755859375,248.0,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,12.5,0.66376953125,8.3,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,47.5,12.9,2.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045215,1.0,217.3,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045605,1.3,221.9,19.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.043945,1.2,231.3,20.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.043652,1.2,235.2,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,171.5,19.1,2.8,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045703,1.1,224.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046582,1.3,220.0,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,28.9,73.3,1.5,4.0,0,Success,0
+Synthetic Full,File System,Tuesday,0.249707,2.5,17.1,5.0,0,Success,0
+Differential,Microsoft Sql Database,Tuesday,0.041211,2.6,34.5,5.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046484,0.88115234375,218.5,6.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.043164,1.1,234.0,7.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.043945,1.1,234.2,8.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.05957,1.7,168.0,9.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.052734,1.5,193.2,10.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.049805,1.6,207.1,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,4.5,10.5,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.048828,1.3,207.1,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,28.3,0.480078125,10.1,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Tuesday,0.048047,1.1,214.1,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047754,1.2,215.2,14.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045703,1.4,223.5,15.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045508,1.4,228.7,16.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045605,1.4,225.3,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,24.9,1.2,10.3,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,45.1,9.5,5.5,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044141,1.1,229.7,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045215,1.2,225.4,19.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.04502,1.3,229.3,20.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.040332,0.89951171875,243.8,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,191.9,21.7,3.2,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.039062,0.905078125,252.3,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.043652,1.2,232.3,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,30.4,80.4,1.5,4.0,0,Success,0
+Differential,Microsoft Sql Database,Wednesday,0.04043,2.6,34.6,5.0,0,Success,0
+Synthetic Full,File System,Wednesday,0.299414,2.9,14.2,5.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.046875,1.4,216.2,6.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.042285,1.1,240.7,7.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045996,1.2,222.6,8.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044824,1.1,229.2,9.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045996,1.2,222.0,10.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043555,1.3,234.7,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,4.5,10.1,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,37.8,14.8,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045508,1.3,228.8,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,150.2,1.6,46.1,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.045996,1.3,224.1,13.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.046094,1.3,227.4,14.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.039062,1.0,251.7,15.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043164,1.1,235.1,16.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.072852,3.0,141.4,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,59.8,13.3,5.7,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,24.9,1.1,8.8,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.046094,1.3,223.3,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045312,1.4,225.9,19.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044336,1.1,232.3,20.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.039551,1.0,248.7,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,184.2,21.7,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043457,1.0,234.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044238,1.2,231.0,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,29.2,80.1,1.4,4.0,0,Success,0
+Synthetic Full,File System,Thursday,0.222168,2.7,19.7,5.0,0,Success,0
+Differential,Microsoft Sql Database,Thursday,0.041699,2.7,35.0,5.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049414,1.2,207.7,6.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.042871,1.1,237.2,7.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.041309,0.90322265625,242.5,8.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04541,1.2,226.6,9.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044043,1.1,231.5,10.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04541,1.2,228.6,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,164.2,20.5,23.4,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,4.5,10.1,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045508,1.2,226.4,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,155.0,1.5,42.3,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045117,1.2,227.6,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04375,1.1,235.7,14.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.040527,1.1,243.5,15.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044922,1.2,227.4,16.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.043359,1.1,231.1,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,24.3,1.2,9.5,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,63.5,12.5,6.9,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044727,1.2,220.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046973,1.4,214.7,19.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04707,1.3,218.5,20.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.042871,1.2,238.2,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,181.9,20.7,2.8,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.041016,0.90927734375,244.2,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.042676,1.1,241.2,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,29.4,78.0,1.7,4.0,0,Success,0
+Synthetic Full,File System,Friday,0.259961,2.1,31.3,5.0,0,Success,0
+Differential,Microsoft Sql Database,Friday,0.043262,2.8,33.9,5.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04668,1.4,219.8,6.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043066,1.2,239.6,7.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.042871,1.2,237.1,8.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043066,1.1,239.9,9.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043066,1.2,240.8,10.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046289,1.4,221.4,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,5.1,11.1,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,43.1,15.4,0.8,12.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045801,1.2,227.1,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,28.6,0.49208984375,9.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044531,1.3,231.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.052344,1.6,197.1,14.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.042578,1.1,237.9,15.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046191,1.6,218.3,16.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046875,1.4,220.5,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,394.8,12.4,106.3,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,169.3,12.3,20.1,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.040332,1.2,243.7,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043457,1.1,237.8,19.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044629,1.2,234.6,20.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044141,1.2,234.4,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,180.1,20.0,2.8,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.042285,1.0,241.3,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046484,1.2,221.1,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,29.7,67.7,5.8,4.0,1,Success,0
+Synthetic Full,File System,Saturday,9.1,6.9,2.2,5.0,1,Success,0
+Differential,Microsoft Sql Database,Saturday,0.040234,2.6,35.6,5.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045898,1.1,225.2,6.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.040918,1.3,246.4,7.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044922,1.2,231.2,8.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045117,1.4,229.4,9.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045215,1.3,227.2,10.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044824,1.3,229.3,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,4.7,10.8,0.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,115.9,18.0,14.9,12.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044141,1.2,231.7,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,27.0,0.46044921875,9.5,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Saturday,0.044629,1.1,233.2,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043164,1.0,241.4,14.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043555,1.3,236.2,15.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044922,0.94228515625,227.6,16.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044727,1.3,225.6,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,259.3,12.9,33.3,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,22.0,0.809375,9.9,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043555,1.3,229.3,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.042188,1.1,241.4,19.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043164,1.1,241.2,20.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043555,1.2,238.2,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,192.9,21.0,3.0,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045508,1.1,227.9,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043652,1.1,233.4,23.0,1,Success,0
+Full,Microsoft Sql Database,Sunday,0.165723,6.3,68.6,4.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,29.0,73.9,6.1,4.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,762.7,268.4,208.7,5.0,1,Success,0
+Differential,Microsoft Sql Database,Sunday,0.024512,1.6,52.6,5.0,1,Success,0
+Synthetic Full,File System,Sunday,0.219434,2.4,20.2,5.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.049316,1.5,207.6,6.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04541,1.3,228.2,7.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046484,1.3,219.4,8.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047559,1.2,216.4,9.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045996,1.2,224.9,10.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,1126.4,168.6,328.5,11.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043359,0.79775390625,236.0,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,29.9,13.0,0.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.4625,1.9,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044141,1.0,233.3,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,150.4,1.8,47.8,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Sunday,0.045996,1.3,224.4,13.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045312,1.2,225.6,14.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044922,1.1,229.5,15.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043457,1.0,238.9,16.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043359,1.1,237.4,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,20.3,0.93125,9.1,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,42.9,11.8,3.8,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04375,1.2,235.4,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.041309,1.1,249.0,19.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043652,1.2,236.5,20.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,21.0,1,Failed,1
+Synthetic Full,VMware Virtual Machine,Sunday,136.5,1.4,69.9,21.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,5120.0,274.8,329.9,21.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.03916,0.91376953125,255.8,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,88.6,13.0,2.6,22.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.041406,1.1,248.6,22.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,6451.2,289.6,295.6,23.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04375,1.1,238.0,23.0,1,Success,0
+Full,VMware Virtual Machine,Monday,3788.8,44.2,169.2,0.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,29.9,76.2,2.0,4.0,0,Success,0
+Synthetic Full,File System,Monday,0.15459,2.2,23.2,5.0,0,Success,0
+Differential,Microsoft Sql Database,Monday,0.037793,2.4,37.0,5.0,0,Success,0
+Full,File System,Monday,15.4,2.0,206.4,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.050391,1.5,204.9,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045215,1.3,231.5,7.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.042676,1.1,239.5,8.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.041113,0.8541015625,240.6,9.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.038965,0.92080078125,253.3,10.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044824,1.1,228.9,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,135.4,12.3,47.1,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,4.1,9.3,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.041602,0.78828125,237.2,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,18.6,0.33095703125,9.8,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Monday,0.045801,1.2,223.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04668,1.5,221.0,14.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04248,1.2,241.7,15.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044043,1.1,236.2,16.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.041016,0.9248046875,247.0,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,134.3,8.8,29.5,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,13.3,0.58466796875,9.1,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044531,1.2,230.3,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044727,1.1,235.3,19.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044629,1.2,227.9,20.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045117,1.2,232.3,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,193.7,19.8,3.3,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.041113,0.91005859375,241.2,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046289,1.4,224.9,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,36.0,91.4,1.4,4.0,0,Success,0
+Synthetic Full,File System,Tuesday,1.2,1.5,195.1,5.0,0,Success,0
+Differential,Microsoft Sql Database,Tuesday,0.039355,2.5,36.1,5.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.049805,1.6,203.9,6.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045801,1.2,229.5,7.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.04541,1.1,226.6,8.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.149121,3.1,66.4,9.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.061523,1.8,168.9,10.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046387,1.3,219.4,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,4.2,9.9,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.054199,1.4,188.6,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Tuesday,29.8,0.53818359375,10.5,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047168,1.5,220.5,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.050098,1.3,203.8,14.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047266,1.1,219.2,15.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044141,1.1,230.8,16.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.049316,1.3,205.5,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,60.2,12.7,5.1,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,22.7,1.1,9.4,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.040137,0.907421875,246.4,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.04502,1.2,230.1,19.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047168,1.1,218.1,20.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.042676,1.0,235.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,194.0,22.9,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.040332,0.97431640625,245.8,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044922,1.2,226.7,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,30.0,76.2,5.1,4.0,0,Success,0
+Synthetic Full,File System,Wednesday,0.254492,3.2,11.8,5.0,0,Success,0
+Differential,Microsoft Sql Database,Wednesday,0.042676,2.7,34.0,5.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047266,1.3,213.5,6.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.040234,1.0,246.2,7.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04541,1.3,224.7,8.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.041602,1.1,240.8,9.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047559,1.3,218.4,10.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045898,1.3,226.9,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,4.6,10.4,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047656,1.1,213.6,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,152.9,1.6,43.8,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.045898,1.5,226.2,13.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04502,1.3,230.1,14.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04541,1.3,224.7,15.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043555,1.3,234.2,16.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04668,1.3,219.1,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,24.1,1.0,8.2,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,59.7,13.2,5.3,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043652,1.2,231.7,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044141,0.86748046875,231.9,19.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045996,1.1,225.7,20.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.042383,1.2,239.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,192.5,21.3,2.9,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.039941,1.1,248.0,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045117,1.1,230.4,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,29.2,79.2,1.7,4.0,0,Success,0
+Synthetic Full,File System,Thursday,0.22207,2.5,15.3,5.0,0,Success,0
+Differential,Microsoft Sql Database,Thursday,0.040723,2.6,35.1,5.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044238,1.3,229.2,6.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.041406,1.1,246.3,7.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04082,0.94423828125,246.5,8.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045703,1.2,225.1,9.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046289,1.3,221.6,10.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.043652,1.1,236.3,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,165.8,21.4,21.5,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,4.5,9.8,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044824,1.1,228.3,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,40.1,0.70439453125,10.3,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04502,1.3,231.6,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044629,1.2,229.0,14.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.043555,1.2,235.9,15.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04541,1.2,229.0,16.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.042871,1.2,242.5,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,21.4,1.0,9.0,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,60.8,11.0,6.4,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.040527,1.0,246.0,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.043848,1.1,234.1,19.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044531,1.1,232.8,20.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.040918,1.1,242.3,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,188.4,21.3,3.2,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044043,1.1,229.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.05,1.0,205.4,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,31.0,81.3,5.5,4.0,0,Success,0
+Synthetic Full,File System,Friday,0.150098,2.2,21.2,5.0,0,Success,0
+Differential,Microsoft Sql Database,Friday,0.038574,2.5,37.6,5.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04707,1.1,216.4,6.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04668,1.3,219.8,7.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04541,1.2,228.3,8.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047656,1.2,214.9,9.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044336,1.1,233.4,10.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043164,1.2,238.8,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,44.2,17.1,0.3,12.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,4.9,10.5,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045215,1.1,229.2,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,155.5,1.6,46.1,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04375,1.1,235.1,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046777,1.2,219.3,14.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043359,1.1,238.6,15.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044238,1.2,230.2,16.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043555,1.2,237.3,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,393.3,13.3,107.0,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,176.0,12.8,21.3,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.042578,1.0,235.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043066,1.3,238.0,19.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044727,1.1,231.8,20.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047266,0.94541015625,218.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,199.3,23.9,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043652,1.1,234.8,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045312,1.3,227.3,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,31.1,81.9,1.9,4.0,1,Success,0
+Synthetic Full,File System,Saturday,9.2,6.0,2.2,5.0,1,Success,0
+Differential,Microsoft Sql Database,Saturday,0.036328,2.3,39.9,5.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.048438,1.1,214.7,6.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044629,1.3,231.7,7.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045312,1.3,228.7,8.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04502,1.3,228.4,9.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045996,1.3,225.0,10.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04375,1.2,231.9,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,4.5,10.0,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045312,1.1,228.9,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,26.9,0.45908203125,9.2,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Saturday,0.04375,1.2,240.2,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044824,1.3,229.3,14.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044043,1.2,236.1,15.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044629,1.3,234.1,16.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.042578,1.3,241.4,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,21.8,1.1,9.8,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,158.8,13.3,18.2,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.039844,1.0,248.9,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044043,1.1,237.5,19.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043652,1.3,238.6,20.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.042969,1.3,242.6,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,178.4,20.6,3.0,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045508,1.0,226.9,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045605,1.2,229.9,23.0,1,Success,0
+Full,Microsoft Sql Database,Sunday,0.13916,5.9,80.4,4.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,28.4,79.0,6.9,4.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,763.8,273.8,236.9,5.0,1,Success,0
+Synthetic Full,File System,Sunday,0.13877,2.2,23.0,5.0,1,Success,0
+Differential,Microsoft Sql Database,Sunday,0.02373,1.5,54.0,5.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.049023,1.6,210.1,6.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046777,1.3,223.2,7.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043848,1.3,238.6,8.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047461,1.3,219.4,9.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046777,1.2,223.1,10.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,1126.4,168.3,400.3,11.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043652,1.3,235.0,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.422461,1.6,0.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,29.3,13.0,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045508,1.4,230.6,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,13.0,1,Failed,1
+Synthetic Full,VMware Virtual Machine,Sunday,145.8,1.6,48.0,13.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044824,1.4,228.6,13.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044824,1.2,234.1,14.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.042676,1.1,243.8,15.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.048828,1.1,214.4,16.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045703,1.2,228.4,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,148.0,12.4,20.6,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,21.4,0.9501953125,9.5,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045703,1.2,228.8,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.042383,1.1,244.8,19.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.042871,1.1,241.7,20.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,10.7,0.1796875,8.1,21.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,4812.8,258.3,343.3,21.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,21.0,1,Failed,1
+Log,Microsoft Sql Database,Sunday,0.042969,1.1,242.8,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,71.4,10.1,2.5,22.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044434,1.1,234.0,22.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,6348.8,283.7,290.9,23.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043555,1.2,237.2,23.0,1,Success,0
+Full,VMware Virtual Machine,Monday,3788.8,43.5,170.1,0.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,29.1,81.7,1.9,4.0,0,Success,0
+Synthetic Full,File System,Monday,0.156641,2.1,20.3,5.0,0,Success,0
+Differential,Microsoft Sql Database,Monday,0.038574,2.5,35.8,5.0,0,Success,0
+Full,File System,Monday,15.8,1.9,198.8,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.050195,1.2,207.2,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.041113,1.2,241.9,7.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044043,1.0,233.8,8.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.040332,1.1,245.4,9.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.039844,0.94580078125,248.9,10.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.047168,1.3,219.4,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,24.4,11.0,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,4.6,10.0,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.041504,1.0,238.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,143.8,1.6,53.8,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Monday,0.047656,1.2,216.9,13.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044336,1.0,226.2,14.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044727,1.1,227.1,15.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.050488,0.94111328125,206.9,16.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04668,1.2,222.4,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,147.4,11.8,21.7,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,15.1,0.61748046875,9.1,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.041797,1.1,238.1,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044922,1.3,230.6,19.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046484,1.2,220.4,20.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.047168,1.2,222.7,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,178.6,20.4,2.4,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04043,0.9404296875,245.4,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.047266,1.2,218.8,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,29.5,74.8,5.7,4.0,0,Success,0
+Synthetic Full,File System,Tuesday,0.160156,2.3,20.6,5.0,0,Success,0
+Differential,Microsoft Sql Database,Tuesday,0.041211,2.6,34.8,5.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.048828,1.3,211.6,6.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.04541,1.1,227.7,7.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046191,1.1,225.1,8.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.069629,1.8,147.3,9.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.048535,1.4,215.5,10.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046582,1.4,221.3,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,4.8,10.3,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,160.0,20.9,22.3,12.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.049121,1.5,210.7,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Tuesday,29.2,0.492578125,9.4,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.05332,1.6,194.6,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046973,1.5,218.9,14.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046777,1.2,220.1,15.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045801,1.2,225.5,16.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.043359,1.2,236.4,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,61.4,10.9,5.8,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,22.8,0.790625,9.9,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.04541,1.3,226.2,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045117,1.1,232.6,19.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045508,1.2,229.6,20.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.039648,0.96201171875,255.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,168.3,22.0,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.041602,0.9591796875,239.0,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045508,1.2,229.4,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,29.2,75.7,5.5,4.0,0,Success,0
+Synthetic Full,File System,Wednesday,0.162598,2.4,19.6,5.0,0,Success,0
+Differential,Microsoft Sql Database,Wednesday,0.041309,2.6,34.1,5.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047363,1.2,220.7,6.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043945,1.3,238.0,7.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045703,1.3,228.7,8.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044434,1.1,235.0,9.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045605,1.2,233.5,10.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043262,1.2,240.9,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,42.3,15.5,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,4.6,10.2,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043945,1.3,233.9,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Wednesday,154.8,1.8,39.2,13.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.046973,1.2,223.4,13.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044727,1.2,230.2,14.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.042383,1.1,239.8,15.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04502,1.2,233.2,16.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044238,1.1,232.5,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,23.0,1.1,9.7,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,63.0,11.7,6.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.040527,1.0,246.8,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045312,1.3,225.7,19.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043359,1.1,241.0,20.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043848,1.1,235.7,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,163.7,20.7,1.9,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.041309,1.0,246.2,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.042871,1.3,240.9,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,29.9,79.4,1.7,4.0,0,Success,0
+Synthetic Full,File System,Thursday,0.135645,1.8,22.4,5.0,0,Failed,1
+Differential,Microsoft Sql Database,Thursday,0.038965,2.5,36.6,5.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045215,1.1,227.2,6.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044629,1.1,230.0,7.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049707,1.3,212.5,8.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044238,1.1,232.6,9.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045117,1.1,232.7,10.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045703,1.2,229.8,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,4.6,10.2,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,166.5,18.7,20.7,12.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044629,1.2,231.9,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,31.1,0.5150390625,8.6,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045801,1.2,228.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04873,1.2,215.0,14.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044629,1.2,234.5,15.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.040918,1.0,247.9,16.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04541,1.1,228.6,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,61.9,12.5,5.0,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,24.2,1.1,9.5,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04209,1.0,239.9,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044434,1.2,231.6,19.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047266,1.1,218.5,20.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044531,1.3,233.6,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,180.4,22.2,2.5,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045801,1.2,226.9,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044727,1.3,230.2,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,29.1,80.6,1.5,4.0,0,Success,0
+Synthetic Full,File System,Friday,13.5,2.2,198.2,5.0,0,Success,0
+Differential,Microsoft Sql Database,Friday,0.03418,2.2,42.8,5.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046582,1.1,222.8,6.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045508,1.3,228.0,7.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044824,1.3,232.8,8.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044238,1.2,233.1,9.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044824,1.3,229.3,10.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044629,1.3,235.5,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,4.7,10.4,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,38.3,14.8,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04668,1.2,224.9,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,151.8,1.5,45.6,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.04541,1.4,228.4,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043945,1.1,235.4,14.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.040723,1.0,243.6,15.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046289,1.2,219.3,16.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045215,1.3,229.3,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,393.6,12.7,108.4,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,172.3,13.6,20.5,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046875,1.2,215.3,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04668,1.3,223.4,19.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046387,1.3,225.8,20.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043848,1.2,238.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,185.1,21.0,3.0,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.042285,1.1,239.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044629,1.2,233.6,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,30.1,76.8,1.8,4.0,1,Success,0
+Synthetic Full,File System,Saturday,0.162988,1.9,21.1,5.0,1,Failed,1
+Differential,Microsoft Sql Database,Saturday,0.044824,2.9,32.0,5.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.049414,1.3,210.5,6.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044531,1.0,230.8,7.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04668,0.9701171875,221.7,8.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046387,1.3,223.6,9.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.047852,1.5,218.6,10.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.047461,1.4,218.6,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,4.4,10.0,0.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,116.9,19.0,14.8,12.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.050391,1.5,206.9,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,30.3,0.513671875,10.6,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Saturday,0.046191,1.2,228.3,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044043,1.3,235.7,14.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.048047,1.3,217.2,15.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045996,1.2,226.8,16.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.047363,1.1,221.8,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,157.1,13.7,19.8,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,21.1,0.7951171875,9.4,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.041309,1.0,241.7,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045801,1.2,227.5,19.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045508,1.1,231.7,20.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045312,1.2,229.9,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,187.6,21.0,2.4,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046387,1.4,220.8,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045703,1.2,227.9,23.0,1,Success,0
+Full,Microsoft Sql Database,Sunday,0.142285,6.3,79.0,4.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,30.3,84.7,6.3,4.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,764.4,273.3,223.8,5.0,1,Success,0
+Differential,Microsoft Sql Database,Sunday,0.023828,1.5,56.3,5.0,1,Success,0
+Synthetic Full,File System,Sunday,13.4,2.1,196.8,5.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.048438,1.4,215.2,6.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.049121,1.4,211.8,7.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045996,1.4,223.4,8.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045898,1.3,223.7,9.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047656,1.2,221.2,10.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,1126.4,172.1,362.8,11.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043945,1.3,236.8,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.473633,1.6,0.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,30.0,12.5,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04668,1.3,218.2,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,144.3,1.6,44.6,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Sunday,0.046777,1.3,217.4,13.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046191,1.2,225.1,14.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046973,1.2,219.6,15.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045605,1.2,227.7,16.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047266,1.1,221.2,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,19.3,0.862890625,8.4,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,149.8,12.1,20.1,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043945,1.0,233.1,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04707,1.3,221.2,19.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047266,1.2,222.0,20.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,11.9,0.20927734375,9.4,21.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,21.0,1,Failed,1
+Full,VMware Virtual Machine,Sunday,5017.6,262.5,297.0,21.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044531,1.1,234.3,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,78.5,12.6,1.4,22.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047266,1.3,219.3,22.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,6348.8,280.2,276.0,23.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046191,1.1,226.5,23.0,1,Success,0
+Full,VMware Virtual Machine,Monday,3788.8,42.5,164.6,0.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,28.9,77.5,2.0,4.0,0,Success,0
+Synthetic Full,File System,Monday,0.175977,1.6,20.2,5.0,0,Failed,1
+Differential,Microsoft Sql Database,Monday,0.036035,2.3,39.1,5.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.049023,1.5,214.3,6.0,0,Success,0
+Full,File System,Monday,15.0,1.9,214.2,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045215,1.4,230.8,7.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044824,0.8443359375,231.6,8.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.048438,1.2,217.6,9.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.039746,1.1,250.8,10.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045996,1.3,225.0,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,15.6,7.6,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,4.0,9.7,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.043555,1.2,232.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,139.5,1.4,63.9,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Monday,0.046289,1.2,226.8,13.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.047363,1.4,220.9,14.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044238,1.2,238.4,15.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046875,1.2,223.0,16.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046582,1.3,221.0,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,134.4,9.7,27.4,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,12.7,0.56240234375,8.2,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04375,1.2,233.5,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045312,1.2,229.5,19.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045117,1.3,228.5,20.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045605,1.1,228.4,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,152.0,17.9,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044531,1.2,229.5,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.049219,1.4,211.0,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,31.4,79.7,5.0,4.0,0,Success,0
+Synthetic Full,File System,Tuesday,0.214453,2.6,18.4,5.0,0,Success,0
+Differential,Microsoft Sql Database,Tuesday,0.03916,2.5,36.2,5.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.04834,1.2,215.1,6.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047461,1.3,219.6,7.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047168,1.4,226.6,8.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.059863,1.7,171.5,9.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.051172,1.5,197.5,10.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046484,1.4,217.5,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,160.9,21.9,20.8,12.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Tuesday,4.5,10.4,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.051465,1.4,203.6,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,28.0,0.4603515625,10.1,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Tuesday,0.050684,1.2,204.2,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044727,1.1,229.9,14.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047852,1.4,217.8,15.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045801,1.1,227.6,16.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046777,1.2,218.8,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,64.5,13.3,6.0,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,24.8,1.0,8.9,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047266,1.3,216.5,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044531,1.3,232.8,19.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045508,1.1,231.7,20.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044434,1.1,233.7,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,185.4,21.6,2.8,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.041895,1.2,240.2,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044922,1.2,232.7,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,30.9,76.4,1.5,4.0,0,Success,0
+Synthetic Full,File System,Wednesday,0.206055,2.6,18.9,5.0,0,Success,0
+Differential,Microsoft Sql Database,Wednesday,0.042383,2.7,35.1,5.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047461,1.3,222.6,6.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.046387,1.2,224.8,7.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045508,1.2,227.8,8.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045508,1.1,227.2,9.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044824,1.2,228.8,10.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045703,1.4,229.2,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,4.5,10.2,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047363,1.1,219.6,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,149.5,1.7,48.4,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.046973,1.3,219.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047559,1.3,220.0,14.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04502,1.3,224.3,15.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043555,1.2,226.0,16.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.058984,1.8,172.2,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,26.3,1.4,9.3,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,60.8,11.8,6.8,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.073633,3.1,138.8,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.051953,1.6,197.0,19.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.046191,1.3,225.4,20.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.045703,1.1,228.7,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,194.6,21.2,3.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.041309,1.1,249.9,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044629,1.1,236.6,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,30.7,87.2,1.4,4.0,0,Success,0
+Synthetic Full,File System,Thursday,0.187207,2.5,21.2,5.0,0,Success,0
+Differential,Microsoft Sql Database,Thursday,0.062695,4.0,24.5,5.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.050098,1.2,211.1,6.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.043066,1.1,237.0,7.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047559,1.4,223.2,8.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047363,1.4,221.3,9.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047852,1.2,220.5,10.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046875,1.5,226.4,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,166.9,21.5,21.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,5.1,11.1,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047656,1.2,220.3,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,26.7,0.4576171875,9.6,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.050977,1.3,202.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046289,1.2,227.0,14.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045898,1.2,229.5,15.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047363,1.2,220.6,16.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.043457,1.0,232.2,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,62.9,11.1,6.7,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,24.6,1.1,9.2,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04541,1.2,223.1,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.048438,1.5,213.2,19.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.048926,1.1,211.4,20.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.042578,0.9697265625,239.8,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,187.0,22.5,2.6,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.048047,1.2,213.3,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04707,1.1,219.7,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,37.4,81.2,10.6,4.0,0,Success,0
+Synthetic Full,File System,Friday,0.193652,2.3,21.5,5.0,0,Success,0
+Differential,Microsoft Sql Database,Friday,0.047656,2.5,31.3,5.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.049414,1.2,210.4,6.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047461,1.2,223.7,7.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047461,1.1,223.2,8.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046777,1.1,224.0,9.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045898,1.1,226.5,10.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045801,1.1,231.2,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,4.8,10.5,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,42.1,17.4,0.2,12.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044531,1.1,229.9,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,152.2,1.9,47.9,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044336,1.1,234.8,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.048047,1.4,217.8,14.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.050098,1.8,204.4,15.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047363,1.3,218.1,16.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.042578,1.1,236.2,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,395.1,13.6,94.2,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,171.9,13.3,18.9,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.050684,1.6,203.2,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045996,1.3,225.7,19.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.048242,1.2,215.3,20.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04668,1.3,229.9,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,192.2,21.9,3.0,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045605,1.1,229.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047363,1.3,222.6,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,29.6,81.4,6.8,4.0,1,Success,0
+Synthetic Full,File System,Saturday,8.7,6.5,2.3,5.0,1,Success,0
+Differential,Microsoft Sql Database,Saturday,0.049219,3.1,30.5,5.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.048242,1.2,215.7,6.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043945,1.3,233.4,7.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043848,1.1,241.8,8.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046387,1.1,228.7,9.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045312,1.3,231.2,10.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044531,1.2,235.6,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,4.5,10.4,0.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,116.7,18.1,14.6,12.0,1,Failed,1
+Log,Microsoft Sql Database,Saturday,0.047754,1.2,219.5,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,25.4,0.45908203125,9.9,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Saturday,0.045117,1.2,233.7,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044727,1.1,235.5,14.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04541,1.1,231.1,15.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046191,1.4,229.0,16.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.047168,1.0,221.2,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,155.8,14.5,19.4,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,24.0,1.0,9.6,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.040918,0.9669921875,247.5,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045996,1.3,225.4,19.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044531,1.1,233.6,20.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046387,1.1,225.3,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,188.2,21.0,3.1,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.041992,1.1,245.3,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04375,1.2,238.6,23.0,1,Success,0
+Full,Microsoft Sql Database,Sunday,0.133594,5.6,85.5,4.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,29.4,77.6,6.0,4.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,756.4,264.5,213.1,5.0,1,Success,0
+Synthetic Full,File System,Sunday,0.189062,2.2,21.4,5.0,1,Success,0
+Differential,Microsoft Sql Database,Sunday,0.016699,1.1,81.0,5.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.048535,1.2,213.2,6.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04248,1.1,238.0,7.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047852,1.2,217.9,8.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.042871,1.1,238.0,9.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044336,1.4,235.2,10.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,1024.0,168.0,351.8,11.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045117,1.5,230.2,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.371191,1.3,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045215,1.2,233.2,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,146.0,1.7,52.6,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Sunday,0.04375,1.1,238.9,13.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046094,1.1,227.4,14.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044336,1.2,234.9,15.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046387,1.2,226.8,16.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046191,1.1,230.2,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,146.2,12.6,19.8,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,23.5,1.3,9.2,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045605,1.1,230.4,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044434,1.5,233.8,19.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.041016,0.899609375,248.4,20.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,15.0,0.25400390625,8.9,21.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,21.0,1,Failed,1
+Full,VMware Virtual Machine,Sunday,4915.2,256.5,320.1,21.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044434,1.2,237.6,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,75.7,12.8,1.3,22.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04248,1.0,247.3,22.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,6348.8,294.5,285.8,23.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04248,1.2,245.3,23.0,1,Success,0
+Full,VMware Virtual Machine,Monday,3788.8,42.0,163.4,0.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,29.2,77.7,5.8,4.0,0,Success,0
+Synthetic Full,File System,Monday,0.20293,2.3,19.0,5.0,0,Success,0
+Differential,Microsoft Sql Database,Monday,0.039355,2.5,36.6,5.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046289,1.1,222.6,6.0,0,Success,0
+Full,File System,Monday,16.0,1.9,195.8,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.045801,1.2,230.3,7.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.040625,1.1,252.9,8.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.042773,1.2,241.2,9.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.039355,1.1,255.8,10.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04375,1.4,235.2,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,14.6,7.6,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,4.2,10.0,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.041992,1.0,240.7,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,140.7,1.6,66.7,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Monday,0.044434,1.1,232.5,13.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04834,1.5,216.0,14.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046777,1.4,221.6,15.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04248,1.2,240.7,16.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04873,1.5,209.8,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,24.0,8.7,0.7,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,13.7,0.62021484375,8.5,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.046387,1.2,225.0,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.060254,1.4,173.8,19.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.050391,1.3,207.5,20.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.047656,1.1,214.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,170.8,18.0,3.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.05,1.4,212.0,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.047754,1.1,220.0,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,28.9,76.0,1.9,4.0,0,Success,0
+Differential,Microsoft Sql Database,Tuesday,0.044922,2.9,32.6,5.0,0,Success,0
+Synthetic Full,File System,Tuesday,0.225586,2.7,17.0,5.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.055469,1.4,188.3,6.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046875,1.3,223.2,7.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.051758,1.2,202.8,8.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.119434,3.1,85.2,9.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.053809,1.3,195.0,10.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.04248,1.3,238.8,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,159.5,19.8,21.8,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,4.5,9.8,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.051953,1.4,201.9,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,186.4,2.1,12.1,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Tuesday,0.055371,1.4,189.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.051172,1.3,205.4,14.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.051855,1.5,203.9,15.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.053223,1.5,193.7,16.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.049316,1.2,208.4,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,24.3,1.0,9.6,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,169.0,12.5,20.3,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.053516,1.5,195.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.049707,1.3,214.7,19.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044531,1.0,236.5,20.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.05127,1.3,205.4,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,188.6,21.3,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.048047,1.4,216.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047461,1.3,219.9,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,29.2,80.2,1.5,4.0,0,Success,0
+Differential,Microsoft Sql Database,Wednesday,0.042383,2.7,33.9,5.0,0,Success,0
+Synthetic Full,File System,Wednesday,0.239746,2.6,17.9,5.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.050879,1.2,210.7,6.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04668,1.2,220.9,7.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049316,1.3,214.3,8.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.050488,1.3,211.1,9.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049219,1.3,214.4,10.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049219,1.4,212.3,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,4.4,9.4,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,41.2,16.9,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049316,1.2,213.7,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,149.7,1.8,48.4,13.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.046484,1.4,230.9,13.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049316,1.2,213.6,14.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,0.0,0.0,1.0,14.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.050488,1.3,211.8,15.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.040332,0.95556640625,251.3,16.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044629,1.1,233.9,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,24.7,1.2,9.5,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,61.9,11.8,6.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.041211,0.973046875,245.8,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.044824,1.3,234.8,19.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047168,1.1,224.7,20.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04502,1.1,232.6,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,262.9,22.1,4.4,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.043457,1.1,240.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.048828,1.2,217.3,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,30.4,83.0,1.8,4.0,0,Success,0
+Differential,Microsoft Sql Database,Thursday,0.037207,2.4,39.9,5.0,0,Success,0
+Synthetic Full,File System,Thursday,0.201855,2.6,18.6,5.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049023,1.2,212.1,6.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.051465,1.5,206.8,7.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04668,1.1,226.2,8.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.050098,1.1,211.1,9.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.050488,1.2,210.8,10.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046191,1.3,224.4,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,4.6,10.6,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,165.4,19.8,22.3,12.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.050098,1.2,208.7,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Thursday,26.7,0.4689453125,10.3,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.05127,1.4,202.8,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046582,1.1,226.8,14.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.052051,1.4,200.4,15.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049512,1.3,209.7,16.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049023,1.4,210.8,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,58.7,2.5,18.6,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,62.0,13.4,6.0,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.041211,0.9736328125,245.5,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04707,1.3,224.1,19.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.050293,1.4,209.7,20.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045312,1.2,224.8,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,181.5,21.3,2.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049316,1.4,212.3,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.050293,1.3,214.2,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,30.4,69.4,6.1,4.0,0,Success,0
+Synthetic Full,File System,Friday,0.211621,2.6,18.3,5.0,0,Success,0
+Differential,Microsoft Sql Database,Friday,0.039453,2.1,37.8,5.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.050977,1.2,204.7,6.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047461,1.4,219.4,7.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.040625,0.89462890625,250.1,8.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.049609,1.2,212.1,9.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.049316,1.3,212.2,10.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045996,1.3,221.1,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,4.3,10.1,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,27.8,11.0,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.052051,1.2,199.5,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,149.2,1.8,55.0,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Friday,0.050879,1.3,206.4,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.051953,1.7,197.3,14.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.053711,1.6,192.1,15.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.053223,1.5,199.7,16.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044824,1.2,229.0,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,157.7,13.1,21.2,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,398.7,12.8,112.5,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047461,1.4,220.2,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.047656,1.2,222.4,19.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044434,1.2,236.0,20.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045508,0.94482421875,228.0,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,168.9,18.0,2.6,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045508,1.1,224.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046777,1.3,225.2,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,29.4,75.7,7.0,4.0,1,Success,0
+Synthetic Full,File System,Saturday,9.3,6.7,2.1,5.0,1,Success,0
+Differential,Microsoft Sql Database,Saturday,0.044922,2.9,33.2,5.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.053711,1.3,196.8,6.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.048926,1.3,215.3,7.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.049609,1.2,215.9,8.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045898,1.1,229.8,9.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045508,1.1,231.0,10.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04375,1.1,239.7,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,105.9,15.8,17.4,12.0,1,Failed,1
+Synthetic Full,VMware Virtual Machine,Saturday,4.2,9.7,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.049023,1.3,212.4,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,25.1,0.43984375,10.8,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Saturday,0.045996,0.9119140625,225.1,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043652,1.1,237.4,14.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044531,1.1,237.5,15.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043555,1.1,231.7,16.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044824,1.2,234.4,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,145.5,12.5,18.3,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,22.1,1.0,9.8,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.040625,1.1,249.4,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044336,1.3,235.9,19.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.049023,1.4,213.3,20.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046094,1.1,226.7,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,158.7,16.1,3.3,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043066,1.1,239.2,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043164,1.2,246.0,23.0,1,Success,0
+Full,Microsoft Sql Database,Sunday,0.178711,6.0,65.3,4.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,29.1,77.3,1.6,4.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,756.6,264.2,215.4,5.0,1,Success,0
+Differential,Microsoft Sql Database,Sunday,0.018359,1.2,73.5,5.0,1,Success,0
+Synthetic Full,File System,Sunday,0.204395,2.6,18.5,5.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.054395,1.6,189.9,6.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.049023,1.2,215.2,7.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.048145,1.5,217.1,8.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.051172,1.3,204.9,9.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047461,1.1,220.1,10.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,1126.4,183.1,367.3,11.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.04502,1.3,234.0,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.465332,1.8,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047168,1.2,222.2,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,142.9,1.5,54.8,13.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,13.0,1,Failed,1
+Log,Microsoft Sql Database,Sunday,0.049316,1.1,218.0,13.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045508,1.4,235.7,14.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,28467.2,418.2,221.1,15.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043457,1.1,241.1,15.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047461,1.3,225.0,16.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.049805,1.4,213.3,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,21.8,1.1,9.6,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,148.0,12.7,20.6,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044629,1.2,237.8,18.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.043555,1.2,242.4,19.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.048145,1.1,216.7,20.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,8.1,0.149609375,7.6,21.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,0.0,0.0,1.0,21.0,1,Failed,1
+Full,VMware Virtual Machine,Sunday,5017.6,274.1,352.8,21.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.047949,1.3,215.7,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,97.0,9.7,2.7,22.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044141,1.2,238.7,22.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,6451.2,286.4,270.3,23.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044727,1.3,237.1,23.0,1,Success,0
+Full,VMware Virtual Machine,Monday,3788.8,41.3,160.9,0.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,29.7,86.3,1.8,4.0,0,Success,0
+Synthetic Full,File System,Monday,0.238086,2.7,16.1,5.0,0,Success,0
+Differential,Microsoft Sql Database,Monday,0.037305,2.4,37.7,5.0,0,Success,0
+Full,File System,Monday,14.8,1.9,220.4,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.05,1.2,208.6,6.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044922,1.1,236.1,7.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.040527,1.2,252.0,8.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.042188,0.9755859375,240.3,9.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.042383,1.1,239.8,10.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.050977,1.5,208.3,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,25.6,11.3,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,4.9,10.6,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.04502,1.5,235.1,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,141.4,1.8,60.2,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Monday,0.043066,1.3,237.8,13.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.051172,1.7,206.7,14.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.052148,1.7,200.0,15.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.054785,1.5,190.3,16.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.050879,1.7,197.8,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,14.0,0.5693359375,8.6,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,26.7,8.3,1.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.048633,1.6,212.8,18.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.048242,1.4,214.7,19.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044531,1.3,232.1,20.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.047266,1.3,221.8,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Monday,157.8,18.2,2.2,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.043848,1.2,237.1,22.0,0,Success,0
+Log,Microsoft Sql Database,Monday,0.044141,1.3,234.4,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,31.1,82.5,6.5,4.0,0,Success,0
+Synthetic Full,File System,Tuesday,0.230859,2.7,17.3,5.0,0,Success,0
+Differential,Microsoft Sql Database,Tuesday,0.05,3.2,28.9,5.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.052734,1.5,198.7,6.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.051074,1.2,214.0,7.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.050293,1.2,212.2,8.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.141895,2.2,71.4,9.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.060938,1.5,171.8,10.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.054395,1.5,196.3,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,5.0,10.8,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,161.4,21.3,20.5,12.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.050391,1.4,210.5,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Tuesday,26.0,1.2,10.0,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.046484,1.1,230.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.045605,1.1,222.3,14.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.062207,2.2,167.5,15.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.048828,1.4,216.3,16.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.049121,1.3,212.1,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,173.6,12.4,21.0,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,25.1,1.1,9.7,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.050293,1.1,207.4,18.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.044141,1.3,233.6,19.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.054883,1.1,190.5,20.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047363,1.4,220.5,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Tuesday,217.8,23.5,2.8,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.047852,1.3,214.9,22.0,0,Success,0
+Log,Microsoft Sql Database,Tuesday,0.043652,1.1,239.6,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,29.6,76.1,4.7,4.0,0,Success,0
+Differential,Microsoft Sql Database,Wednesday,0.048926,3.1,30.7,5.0,0,Success,0
+Synthetic Full,File System,Wednesday,15.5,7.2,2.1,5.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.055273,1.6,191.1,6.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049316,0.9607421875,215.8,7.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049219,1.2,212.2,8.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.04873,1.1,214.7,9.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.05127,1.3,209.1,10.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.046875,1.3,224.8,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,40.2,16.6,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,5.5,10.1,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.051172,1.3,204.2,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,147.8,3.5,50.3,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Wednesday,0.04502,1.1,232.6,13.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.056641,1.6,187.7,14.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049316,1.5,210.5,15.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.053125,1.4,192.6,16.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047266,1.2,221.4,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,25.5,1.1,8.9,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,63.0,12.1,6.2,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.053906,1.6,191.8,18.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.049219,1.2,212.9,19.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.053418,1.3,199.3,20.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047852,1.4,217.9,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Wednesday,254.2,24.0,2.8,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.047363,1.1,219.7,22.0,0,Success,0
+Log,Microsoft Sql Database,Wednesday,0.048047,1.2,220.8,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,31.1,80.4,1.4,4.0,0,Success,0
+Synthetic Full,File System,Thursday,0.130664,2.4,18.5,5.0,0,Success,0
+Differential,Microsoft Sql Database,Thursday,0.044336,2.8,34.3,5.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.050586,1.2,206.1,6.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047266,1.1,219.0,7.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047559,1.1,222.6,8.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.048828,1.2,217.3,9.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.043164,1.2,240.5,10.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049121,1.3,214.5,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,163.8,20.1,22.2,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,5.2,10.9,0.0,12.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049121,1.4,211.9,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,25.3,1.1,10.2,13.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,0.0,0.0,1.0,13.0,0,Failed,1
+Log,Microsoft Sql Database,Thursday,0.049414,1.2,213.9,13.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.048438,1.3,216.6,14.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.048535,1.1,218.3,15.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046094,1.2,229.9,16.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.049316,1.2,211.8,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,63.9,13.3,5.1,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,56.5,2.8,20.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046191,1.2,224.6,18.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.045703,1.3,232.4,19.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.046289,1.1,226.6,20.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.047852,1.2,216.2,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Thursday,378.1,27.4,2.5,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.044531,1.1,233.5,22.0,0,Success,0
+Log,Microsoft Sql Database,Thursday,0.04502,1.3,232.0,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,34.9,94.0,1.3,4.0,0,Success,0
+Differential,Microsoft Sql Database,Friday,0.039648,2.5,37.3,5.0,0,Success,0
+Synthetic Full,File System,Friday,0.111621,2.4,20.2,5.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.05127,1.3,205.3,6.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.048438,1.2,216.9,7.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.049512,1.2,211.6,8.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.044824,1.2,231.8,9.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04668,1.4,227.3,10.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04209,1.0,251.5,11.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,4.8,10.4,0.0,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,44.1,16.3,1.6,12.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.050098,1.3,210.6,12.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,0.0,0.0,1.0,13.0,0,Failed,1
+Synthetic Full,VMware Virtual Machine,Friday,152.8,3.3,47.7,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.053223,1.4,198.1,13.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.050781,1.4,208.3,14.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.046973,1.4,222.4,15.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.053027,1.5,199.4,16.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.049512,1.3,211.3,17.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,182.9,14.2,19.7,18.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,268.9,11.0,79.0,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043457,1.1,237.1,18.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.048535,1.3,215.2,19.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.045801,1.2,229.9,20.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.04707,1.4,221.5,21.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Friday,244.2,30.8,2.0,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043164,1.0,236.0,22.0,0,Success,0
+Log,Microsoft Sql Database,Friday,0.043848,1.1,239.9,23.0,0,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,38.3,94.0,1.3,4.0,1,Success,0
+Differential,Microsoft Sql Database,Saturday,0.045996,2.9,32.5,5.0,1,Success,0
+Synthetic Full,File System,Saturday,8.7,6.4,2.2,5.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.050977,1.2,205.1,6.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.042969,0.83212890625,238.1,7.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045801,1.1,230.3,8.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045605,0.95693359375,230.7,9.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045215,1.2,234.7,10.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044336,1.3,241.2,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,5.2,10.8,0.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,128.5,22.8,15.6,12.0,1,Failed,1
+Log,Microsoft Sql Database,Saturday,0.050781,1.4,207.9,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,0.0,0.0,1.0,13.0,1,Failed,1
+Synthetic Full,VMware Virtual Machine,Saturday,46.3,1.8,5.3,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.04834,1.2,216.9,13.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.049219,1.2,214.4,14.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.044336,1.3,234.0,15.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045898,1.1,228.7,16.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.047852,1.2,223.1,17.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,159.2,14.0,19.1,18.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,146.2,5.8,52.3,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.041602,1.0,249.1,18.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.047266,1.4,223.4,19.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.043848,1.1,240.9,20.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046777,1.1,224.5,21.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Saturday,290.1,29.4,4.2,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.045801,1.0,227.3,22.0,1,Success,0
+Log,Microsoft Sql Database,Saturday,0.046777,1.3,227.5,23.0,1,Success,0
+Full,Microsoft Sql Database,Sunday,0.159863,5.5,72.7,4.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,37.1,97.4,5.8,4.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,761.5,273.0,210.2,5.0,1,Success,0
+Synthetic Full,File System,Sunday,0.109277,2.0,23.7,5.0,1,Success,0
+Differential,Microsoft Sql Database,Sunday,0.023047,1.5,58.5,5.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.052832,1.6,201.9,6.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046973,1.2,222.0,7.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.044629,1.3,241.6,8.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.046582,0.88779296875,230.3,9.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.048633,1.2,220.5,10.0,1,Success,0
+Full,VMware Virtual Machine,Sunday,1126.4,173.4,335.9,11.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045605,1.2,231.5,11.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,Sunday,0.779785,3.0,0.0,12.0,1,Success,0
+Log,Microsoft Sql Database,Sunday,0.045898,1.2,227.0,12.0,1,Success,0
+Synthetic Full,VMware Virtual Machine,,30.2,12.0,0.0,,0,Success,0

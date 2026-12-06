@@ -1,0 +1,62 @@
+{
+    "project": "Prediction of Enterprise Backup Job Outcomes from Operational Data Using Ensemble Learning Techniques",
+    "dataset": "backup_jobs_fyp_schema.csv",
+    "original_rows": 1347,
+    "training_rows": 1335,
+    "success_records": 1234,
+    "failed_records": 101,
+    "excluded_statuses": [
+        "Completed With Exceptions"
+    ],
+    "target_mapping": {
+        "Success": 0,
+        "Failed": 1
+    },
+    "best_model": "Voting Classifier",
+    "selection_metric": "F1 Score",
+    "selection_priority": [
+        "F1 Score",
+        "Recall",
+        "ROC-AUC"
+    ],
+    "features": [
+        "Backup_Type",
+        "Workload_Type",
+        "Day_Of_Week",
+        "Backup_Size_GB",
+        "Throughput_MBps",
+        "Compression_Ratio",
+        "Backup_Hour",
+        "Weekend"
+    ],
+    "categorical_features": [
+        "Backup_Type",
+        "Workload_Type",
+        "Day_Of_Week"
+    ],
+    "numeric_features": [
+        "Backup_Size_GB",
+        "Throughput_MBps",
+        "Compression_Ratio",
+        "Backup_Hour",
+        "Weekend"
+    ],
+    "high_missing_columns_removed": [
+        "CPU_Usage_Pct",
+        "Memory_Usage_Pct",
+        "Storage_Utilization_Pct",
+        "Deduplication_Ratio",
+        "Concurrent_Jobs",
+        "Retry_Count"
+    ],
+    "intentionally_excluded_columns": [
+        "Backup_Job_ID",
+        "Timestamp",
+        "Backup_Duration_Min",
+        "Status",
+        "Failure_Reason"
+    ],
+    "test_size": 0.2,
+    "random_state": 42,
+    "cross_validation": true
+}
