@@ -1,4 +1,6 @@
 import json
+import os
+import hmac
 from pathlib import Path
 import bcrypt
 
@@ -39,15 +41,7 @@ def create_default_user():
     if USER_FILE.exists():
         return
 
-    users = {
-        "admin": {
-            "name": "Backup Administrator",
-            "email": "admin@local",
-            "role": "Admin",
-            "enabled": True,
-            "password": hash_password("admin123")
-        }
-    }
+    users = {}
 
     USER_FILE.write_text(
         json.dumps(users, indent=4),
@@ -83,6 +77,12 @@ def authenticate(username: str, password: str):
     username = username.strip()
 
     if not username or not password:
+        return None
+
+    if username.casefold() == "admin":
+        configured = os.environ.get("BACKUP_ADMIN_PASSWORD", "")
+        if len(configured) >= 16 and hmac.compare_digest(password.encode(), configured.encode()):
+            return {"username": "admin", "name": "Backup Administrator", "email": "", "role": "Admin"}
         return None
 
     if username not in users:
@@ -130,7 +130,7 @@ def add_user(
     if not username:
         return False, "Username cannot be empty."
 
-    if username in users:
+    if username.casefold() == "admin" or username in users:
         return False, "Username already exists."
 
     if len(password) < 6:

@@ -31,14 +31,22 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Default local administrator account:
+Select **Try the public demo** to run a single prediction as a visitor.
+For local administrator access, set the `BACKUP_ADMIN_PASSWORD` environment
+variable to a unique password of at least 16 characters before starting the
+app, then sign in as `admin`.
 
-```text
-Username: admin
-Password: admin123
-```
+## Host and edit on GitHub
 
-Change the default password before sharing or deploying the prototype.
+In Streamlit Community Cloud, deploy this repository using branch `main`
+and entry point `app.py`. Select Python 3.12 and public visibility. The
+public demo works without secrets. For administrator access, set the
+top-level `BACKUP_ADMIN_PASSWORD` value in the app's Streamlit Secrets.
+Keep the password out of GitHub. Accounts created in the app use local
+files and may be lost when the cloud instance is replaced.
+
+Edit files directly on GitHub or in Codespaces. Commits to `main`
+automatically update the hosted app.
 
 ## Batch CSV schema
 

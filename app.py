@@ -20,6 +20,9 @@ if "user" not in st.session_state:
 if st.session_state.user is None:
     def login_page() -> None:
         credentials = render_login()
+        if st.button("Try the public demo", icon=":material/play_arrow:"):
+            st.session_state.user = {"username": "guest", "name": "Demo visitor", "role": "User"}
+            st.rerun()
         if credentials:
             user = authenticate(*credentials)
             if user is None:
