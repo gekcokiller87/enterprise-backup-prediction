@@ -4,7 +4,8 @@ import streamlit as st
 from services.model_service import load_reference_data, predict
 from services.ui import page_header, probability_label
 
-page_header("Predict one backup job", "Enter the eight values used by the trained ensemble pipeline.", ":material/online_prediction:")
+page_header("Check one backup", "Enter the job details to estimate its chance of failure.", ":material/online_prediction:")
+st.caption("For a real job, use its measured transfer speed and compression ratio. The prefilled values let you try a sample prediction.")
 reference = load_reference_data()
 
 with st.form("single_prediction"):
@@ -38,6 +39,6 @@ if submitted:
     cards = st.columns(3)
     cards[0].metric("Predicted outcome", result["Prediction"])
     cards[1].metric("Failure probability", probability_label(failure_probability))
-    cards[2].metric("Risk level", result["Risk_Level"])
+    cards[2].metric("Risk level", result["Risk_Level"], help="Low: 30% or less. Medium: above 30% through 70%. High: above 70%.")
     st.progress(failure_probability, text=f"Estimated failure probability: {failure_probability:.1%}")
     st.caption("This prediction should be reviewed with current backup operations evidence before action is taken.")

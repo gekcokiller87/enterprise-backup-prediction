@@ -1,51 +1,47 @@
-import pandas as pd
 import streamlit as st
 
-from services.model_service import FEATURES, load_metadata, load_metrics, load_model
+from services.model_service import load_metadata, load_metrics
 from services.ui import page_header
 
-page_header("Operations overview", "The deployed artifact, training evidence, and production input contract in one place.", ":material/dashboard:")
+page_header(
+    "Backup risk overview",
+    "Estimate the chance of a backup failure and decide which jobs to review first.",
+    ":material/dashboard:",
+)
 
-metadata = load_metadata()
-metrics = load_metrics()[metadata["best_model"]]
-load_model()
-
-status_row = st.container(horizontal=True, horizontal_alignment="left")
-with status_row:
-    st.badge("Model ready", icon=":material/check_circle:", color="green")
-    st.badge(metadata["best_model"], icon=":material/hub:", color="blue")
-    st.badge(f"{metadata['training_rows']:,} training records", icon=":material/database:", color="gray")
-
-cards = st.columns(4)
-cards[0].metric("Test accuracy", f"{metrics['accuracy']:.2%}")
-cards[1].metric("Failure recall", f"{metrics['recall']:.2%}")
-cards[2].metric("Failure F1", f"{metrics['f1']:.2%}")
-cards[3].metric("ROC-AUC", f"{metrics['roc_auc']:.2%}")
-
-left, right = st.columns([1.35, 1])
-with left:
+can_batch = st.session_state.user["role"] in {"Admin", "Backup Operation"}
+single_card, batch_card = st.columns(2) if can_batch else (st.container(), None)
+with single_card:
     with st.container(border=True):
-        st.subheader("Production feature schema", icon=":material/schema:")
-        feature_table = pd.DataFrame(
-            {
-                "Feature": FEATURES,
-                "Type": ["Category", "Category", "Category", "Number", "Number", "Number", "Integer", "Binary"],
-                "Operational meaning": [
-                    "Backup strategy", "Protected workload", "Scheduled weekday", "Backup data volume", "Observed transfer rate", "Observed compression ratio", "Scheduled hour (0–23)", "Weekend flag (0 or 1)",
-                ],
-            }
-        )
-        st.dataframe(feature_table, hide_index=True, width="stretch", alt="The eight fields required by the deployed model.")
-with right:
-    with st.container(border=True):
-        st.subheader("Decision context", icon=":material/lightbulb:")
-        st.markdown(
-            "The model estimates the probability that a backup job will **fail**. "
-            "Predictions are operational decision support, not an automated approval or scheduling decision."
-        )
-        st.warning(
-            "Throughput and compression ratio may only be known after a job begins. "
-            "Describe predictions using these fields as operational or in-flight predictions.",
-            icon=":material/warning:",
-        )
-        st.caption("Target mapping: Success = 0 · Failed = 1")
+        st.subheader("Check one backup")
+        st.write("Enter the job details to see its estimated chance of failure.")
+        st.page_link("pages/prediction.py", label="Check one backup", icon=":material/arrow_forward:")
+
+if batch_card is not None:
+    with batch_card:
+        with st.container(border=True):
+            st.subheader("Check several backups")
+            st.write("Upload a CSV to review multiple jobs and download their results.")
+            st.page_link("pages/batch_prediction.py", label="Open batch prediction", icon=":material/upload_file:")
+
+st.subheader("Before you start")
+st.write(
+    "Have the job type, workload, schedule, backup size, transfer speed, and compression ratio ready. "
+    "Transfer speed and compression ratio may only be available after the backup starts."
+)
+
+st.subheader("How to read the result")
+st.write(
+    "A higher failure probability means the job deserves a closer look. "
+    "Check the backup logs and job settings before deciding what to do."
+)
+
+with st.expander("Model performance on past jobs"):
+    metadata = load_metadata()
+    metrics = load_metrics()[metadata["best_model"]]
+    accuracy, recall = st.columns(2)
+    accuracy.metric("Jobs classified correctly", f"{metrics['accuracy']:.1%}")
+    recall.metric("Actual failures detected", f"{metrics['recall']:.1%}")
+    st.caption("These scores come from a held-out test set. Performance may differ on new jobs.")
+    if can_batch:
+        st.page_link("pages/analytics.py", label="See full model analytics", icon=":material/analytics:")
